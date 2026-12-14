@@ -1,0 +1,32 @@
+HIRESMART AI - CLASSIFICATION REPORT
+
+                        precision    recall  f1-score   support
+
+            ACCOUNTANT       0.61      0.96      0.74        24
+              ADVOCATE       0.85      0.71      0.77        24
+           AGRICULTURE       1.00      0.54      0.70        13
+               APPAREL       0.86      0.32      0.46        19
+                  ARTS       0.43      0.14      0.21        21
+            AUTOMOBILE       1.00      0.29      0.44         7
+              AVIATION       0.83      0.83      0.83        23
+               BANKING       0.72      0.57      0.63        23
+                   BPO       0.00      0.00      0.00         4
+  BUSINESS-DEVELOPMENT       0.88      0.88      0.88        24
+                  CHEF       0.87      0.83      0.85        24
+          CONSTRUCTION       0.87      0.91      0.89        22
+            CONSULTANT       0.78      0.61      0.68        23
+              DESIGNER       0.84      1.00      0.91        21
+         DIGITAL-MEDIA       0.81      0.68      0.74        19
+           ENGINEERING       0.84      0.88      0.86        24
+               FINANCE       0.70      0.58      0.64        24
+               FITNESS       0.83      0.79      0.81        24
+            HEALTHCARE       0.73      0.70      0.71        23
+                    HR       0.76      1.00      0.86        22
+INFORMATION-TECHNOLOGY       0.67      1.00      0.80        24
+      PUBLIC-RELATIONS       0.63      0.77      0.69        22
+                 SALES       0.63      0.83      0.72        23
+               TEACHER       0.59      1.00      0.74        20
+
+              accuracy                           0.75       497
+             macro avg       0.74      0.70      0.69       497
+          weighted avg       0.75      0.75      0.73       497

@@ -1,0 +1,6 @@
+Metric,Score (%)
+Accuracy,74.65
+Macro Precision,73.76
+Macro Recall,69.98
+Macro F1-score,69.07
+Weighted F1-score,72.79
